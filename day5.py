@@ -39,15 +39,25 @@
 
 
 
-def common(list1,list2):
-    common=[]
-    for i in list1:
-        if i in list2:
-            common.append(i)
-    return common
-list1=[1,2,3,5]
-list2=[1,2,4,6]
-print(common(list1,list2))
+# def common(list1,list2):
+#     common=[]
+#     for i in list1:
+#         if i in list2:
+#             common.append(i)
+#     return common
+# list1=[1,2,3,5]
+# list2=[1,2,4,6]
+# print(common(list1,list2))
+
+
+
+
+# python object oriented proggraming
+class Student:
+    roll_no=101
+    def studentData(self):
+
+
 
 
 
